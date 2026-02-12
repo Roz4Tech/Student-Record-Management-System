@@ -1,2 +1,18 @@
-# Student-Record-Management-System
-A console-based Student Record Management System built in C++. It uses STL vectors and algorithms to add, display, search, update, and sort student records. The project demonstrates the use of structures, functions, and basic data handling in solving real-world record management problems.
+# Student Record Management System (C++)
+
+This project is a simple console-based student management system built using C++.
+
+## Features
+- Add Student
+- Display Students
+- Search Student by ID
+- Update Student
+- Sort by Marks
+
+## Technologies Used
+- C++
+- STL (vector, algorithm)
+- iostream
+
+## Purpose
+This project demonstrates the use of structures, vectors, and algorithms in solving real-world data management problems.
